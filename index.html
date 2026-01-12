@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Crispy Bite</title>
+  <link rel="shortcut icon" href="./images/WhatsApp_Image_2026-01-12_at_3.04.35_PM-removebg-preview.png" type="image/x-icon">
+  <link rel="stylesheet" href="styles.css">
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <style>
+    .container{
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+    .food{
+      /* border: 2px solid skyblue; */
+      padding: 10px;
+      border-radius: 10px;
+      box-shadow: 2px 2px 2px 2px rgba(0, 0, 0, 0.103);
+    }
+
+    .food img{
+      width: 100%;
+    }
+    /* smaller device */
+    @media screen and (max-width: 576px){
+      .container{
+        grid-template-columns: repeat(1, 1fr);
+      }
+    }
+    /* medium device */
+    @media screen and (min-width: 576px) and (max-width: 992px) {
+      .container{
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <div class="logo">
+        <h2>Crispy<span class="color-orange">Bites</span></h2>
+      </div>
+
+      <ul class="menu">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#">Explore Foods</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Faq</a></li>
+        <button class="btn">1200 345 123</button>
+      </ul>
+    </nav>
+  </header>
+  <div class="container">
+    <div class="food">
+      <img src="images/burger.jpg" alt="">
+      <h3>Burger</h3>
+      <p>Price: $100</p>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Repudiandae tempore similique vel ipsum, enim eveniet aspernatur temporibus quos reprehenderit amet!</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/pizza.jpg" alt="">
+      <h3>Pizza</h3>
+      <p>Price: $200</p>
+      <p>Reiciendis facere est, non iste eveniet optio accusamus, ipsum error nostrum provident repellendus nisi soluta asperiores quis enim recusandae expedita.</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/french fries.jpg" alt="">
+      <h3>French Fries</h3>
+      <p>Price: $300</p>
+      <p>Non, saepe suscipit fugiat, magnam ducimus architecto rem eaque, ut expedita corporis ipsa optio porro perspiciatis enim animi dolores nam.</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/hot dog.jpg" alt="">
+      <h3>Hot Dog</h3>
+      <p>Price: $400</p>
+      <p>Pariatur quod commodi reiciendis animi alias fugiat temporibus quas, ipsum praesentium accusamus tempore magnam aspernatur inventore possimus quae, magni beatae.</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/sandwich.jpg" alt="">
+      <h3>Sandwich</h3>
+      <p>Price: $500</p>
+      <p>Distinctio quam adipisci optio eius blanditiis aperiam quaerat provident recusandae non, nobis sit voluptas accusamus quis! Esse aut tempora veniam.</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/fried chicken.jpg" alt="">
+      <h3>Fried Chicken</h3>
+      <p>Price: $600</p>
+      <p>Quia dicta nesciunt amet, incidunt odio ratione ullam, suscipit facere, sint hic molestias magni vitae dolore a deleniti saepe similique!</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/chicken nuggets.jpg" alt="">
+      <h3>Chicken Nuggets</h3>
+      <p>Price: $700</p>
+      <p>Sint illo eum, hic assumenda facilis nam deleniti quibusdam autem, reprehenderit saepe rerum fugit temporibus dolore ea, dolorem minus officiis!</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/shawarma.jpg" alt="">
+      <h3>Shawarma</h3>
+      <p>Price: $800</p>
+      <p>Commodi ratione similique eum expedita minima et perspiciatis quam, dignissimos dolorem saepe cum vitae facilis, provident eos quo doloribus numquam!</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/tecos.jpg" alt="">
+      <h3>Taco</h3>
+      <p>Price: $900</p>
+      <p>Aut ipsa odit excepturi, quas asperiores ullam sit dolorem tenetur illo sequi eaque placeat nesciunt id officia temporibus consequatur dolor!</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/kebab.jpg" alt="">
+      <h3>Kebab</h3>
+      <p>Price: $1000</p>
+      <p>Aspernatur incidunt dolore, quis ipsam provident non magni repellat temporibus recusandae sunt labore necessitatibus voluptatibus quo pariatur odit velit repudiandae!</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/momos.jpg" alt="">
+      <h3>Momos</h3>
+      <p>Price: $1100</p>
+      <p>Debitis, odio. Accusamus, ut! Provident voluptate eligendi similique nostrum quis nam porro, laborum voluptatem obcaecati iusto natus commodi dolorum laudantium!</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+    <div class="food">
+      <img src="images/Hot And Spicy Noodles.jpg" alt="">
+      <h3>Noodles</h3>
+      <p>Price: $1200</p>
+      <p>Veniam qui pariatur animi temporibus quas quisquam similique vitae, facere exercitationem adipisci debitis quasi necessitatibus aspernatur. Iure nam asperiores eligendi.</p>
+      <button>Order Now <i class="fa-solid fa-cart-shopping"></i></button>
+    </div>
+  </div>
+</body>
+</html>
